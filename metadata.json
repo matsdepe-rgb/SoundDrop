@@ -1,0 +1,6 @@
+{
+  "name": "SoundDrop",
+  "description": "Extract audio, cover art, and creator metadata from shared TikTok videos into tagged MP3 files ready for Spotify Local Files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

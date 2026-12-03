@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SoundDrop</string>
+    <string name="nav_extract">Extract</string>
+    <string name="nav_library">Vault</string>
+    <string name="nav_settings">Studio</string>
+    <string name="hero_title">Drop a TikTok link</string>
+    <string name="hero_subtitle">Extract studio-tagged MP3s with embedded cover art and creator credits for Spotify Local Files.</string>
+    <string name="paste_hint">Paste TikTok link (vm.tiktok.com / tiktok.com)</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_extract">Extract Sound</string>
+    <string name="action_pick_video">Pick Video</string>
+    <string name="action_save_spotify">Save &amp; Open Spotify</string>
+    <string name="action_save_only">Save MP3 to Music</string>
+    <string name="action_update_tags">Update ID3 Tags</string>
+    <string name="action_open_spotify">Open Spotify</string>
+    <string name="spotify_guide_title">Add to Spotify Liked Songs</string>
+    <string name="spotify_guide_subtitle">How local files appear inside your Spotify library</string>
+    <string name="empty_vault_title">Your audio vault is empty</string>
+    <string name="empty_vault_body">Share any TikTok video to SoundDrop or paste a link on the Extract tab to build your local MP3 library.</string>
+</resources>
